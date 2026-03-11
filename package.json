@@ -1,0 +1,7 @@
+{
+  "name": "app-modal",
+  "version": "1.0.0",
+  "description": "Bootstrap modal helper for Rails/Hotwire apps",
+  "main": "app_modal.js",
+  "license": "MIT"
+}
